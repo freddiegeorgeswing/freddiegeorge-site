@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /thank-you
+
+Sitemap: https://freddiegeorge.co.uk/sitemap.xml
