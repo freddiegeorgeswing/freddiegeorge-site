@@ -233,3 +233,15 @@ input[type=date]::-webkit-date-and-time-value{text-align:left}
 .clips-strip .clip-title{font-size:.98rem;padding:0 10px 14px}
 .clips-strip .clip-title::before{margin-bottom:8px}
 @media(max-width:860px){.clips-strip .clip{width:calc((100% - 18px)/2)}}
+
+/* Fully centred pages: venues, care-homes, private-events */
+.all-center form,.all-center .faq{text-align:center}
+.all-center .faq summary{display:block;position:relative;padding:0 2.2rem}
+.all-center .faq summary::after{position:absolute;right:0;top:50%;transform:translateY(-50%);line-height:1}
+.all-center label{padding-left:.22em}
+.all-center input,.all-center textarea{text-align:center}
+.all-center select{text-align:center;text-align-last:center;-webkit-appearance:none;appearance:none;padding-left:2.4rem;padding-right:2.4rem;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%2314254a' stroke-width='1.5'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 1rem center}
+.all-center input[type=date]{position:relative;text-align:center;padding-left:2.4rem;padding-right:2.4rem}
+.all-center input[type=date]::-webkit-date-and-time-value{text-align:center}
+.all-center input[type=date]::-webkit-datetime-edit{text-align:center}
+.all-center input[type=date]::-webkit-calendar-picker-indicator{position:absolute;right:1rem;margin:0}
